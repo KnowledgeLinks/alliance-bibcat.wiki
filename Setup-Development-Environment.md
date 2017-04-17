@@ -27,4 +27,21 @@
        git checkout -b development 
        git pull origin development
 
-1. Make an `instance` directory
+1. Install Python Dependencies using `pip`
+
+       pip install -r requirements.txt 
+
+1. Make an `instance` directory for development configuration
+
+       mkdir instance
+
+   Create a `config.py` file
+
+       touch config.py
+
+   Open `config.py` in a text editor and the following lines to the top of the file:
+
+       import os
+       import sys
+       sys.path.append(os.path.abspath(os.path.dirname(__file__)))
+       from example_instance.config import *
