@@ -1,7 +1,7 @@
 
 1. Download and install the latest Python 3 distribution (currently 3.6) from the 
    [Python website](https://www.python.org/downloads/).
-1. Create and Activate a Python Virtual Environment for Development
+1. Create and Activate a Python Virtual Environment for Development from your OS command-line
 
        python -m venv py3-dev
        source py3-dev/bin/activate # for Linux and MacOS
