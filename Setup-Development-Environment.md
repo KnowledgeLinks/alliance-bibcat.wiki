@@ -3,7 +3,7 @@
    [Python website](https://www.python.org/downloads/).
 1. Create and Activate a Python Virtual Environment for Development
 
-       python -m py3-dev
+       python -m venv py3-dev
        source py3-dev/bin/activate # for Linux and MacOS
        py3-env\Scripts\activate # for Windows
 
